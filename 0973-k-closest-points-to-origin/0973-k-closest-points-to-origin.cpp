@@ -1,28 +1,26 @@
 class Solution {
 public:
     vector<vector<int>> kClosest(vector<vector<int>>& points, int k) {
-        priority_queue<pair<int, vector<int>>> pq;
+        priority_queue<pair<int, vector<int>>> maxhp;
 
-        for (auto& point : points) {
+        for(auto& x: points){
+            int dis = x[0]*x[0] + x[1]*x[1];
 
-            int dist = point[0] * point[0] + point[1] * point[1];
+            maxhp.push({dis,x});
 
-            pq.push({dist, point});
-
-            
-            if (pq.size() > k) {
-                pq.pop();
+            if(maxhp.size() > k){
+                maxhp.pop();
             }
         }
 
-        vector<vector<int>> result;
+        vector<vector<int>> res;
 
-        while (!pq.empty()) {
-            result.push_back(pq.top().second);
-            pq.pop();
+        while(!maxhp.empty()){
+            res.push_back(maxhp.top().second);
+            maxhp.pop();
         }
 
-        return result;
+        return res;
 
 
     }

@@ -1,39 +1,26 @@
+
 class Solution {
 public:
-
-    int find_max(const vector<int>& f) {
-        int max_val = 0;
-        for (int count : f) {
-            if (count > max_val) {
-                max_val = count;
-            }
-        }
-        return max_val;
-    }
-
     int characterReplacement(string s, int k) {
+        vector<int> freq(26, 0);
 
-        int low = 0; 
-        int res = 0;
-        vector<int> f(26,0);
-        for (int high = 0; high < s.size(); high++){
-            f[s[high] - 'A']++;
-            int len = high - low + 1;
-            int max_count = find_max(f);
-            int diff = len - max_count;
-            while ( diff > k){
-                f[s[low] - 'A']--;
-                low++;
-                len = high - low + 1;
-                max_count = find_max(f);
-                diff = len - max_count;
+        int left = 0;
+        int maxFreq = 0;
+        int ans = 0;
+
+        for (int right = 0; right < s.size(); right++) {
+            freq[s[right] - 'A']++;
+
+            maxFreq = max(maxFreq, freq[s[right] - 'A']);
+
+            while ((right - left + 1) - maxFreq > k) {
+                freq[s[left] - 'A']--;
+                left++;
             }
 
-            len = high - low + 1;
-            res = max(res, len);
-
-
+            ans = max(ans, right - left + 1);
         }
-        return res;
+
+        return ans;
     }
 };

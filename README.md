@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Dhushyanthc/DSA/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Dhushyanthc/DSA/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Dhushyanthc/DSA/tree/master/1752-check-if-array-is-sorted-and-rotated) |
+| [3805-count-caesar-cipher-pairs](https://github.com/Dhushyanthc/DSA/tree/master/3805-count-caesar-cipher-pairs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -188,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0784-letter-case-permutation](https://github.com/Dhushyanthc/DSA/tree/master/0784-letter-case-permutation) |
 | [0844-backspace-string-compare](https://github.com/Dhushyanthc/DSA/tree/master/0844-backspace-string-compare) |
 | [1143-longest-common-subsequence](https://github.com/Dhushyanthc/DSA/tree/master/1143-longest-common-subsequence) |
+| [3805-count-caesar-cipher-pairs](https://github.com/Dhushyanthc/DSA/tree/master/3805-count-caesar-cipher-pairs) |
 ## Stack
 |  |
 | ------- |
@@ -252,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/Dhushyanthc/DSA/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0692-top-k-frequent-words](https://github.com/Dhushyanthc/DSA/tree/master/0692-top-k-frequent-words) |
 | [0904-fruit-into-baskets](https://github.com/Dhushyanthc/DSA/tree/master/0904-fruit-into-baskets) |
+| [3805-count-caesar-cipher-pairs](https://github.com/Dhushyanthc/DSA/tree/master/3805-count-caesar-cipher-pairs) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -340,6 +343,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0973-k-closest-points-to-origin](https://github.com/Dhushyanthc/DSA/tree/master/0973-k-closest-points-to-origin) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Dhushyanthc/DSA/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [2235-add-two-integers](https://github.com/Dhushyanthc/DSA/tree/master/2235-add-two-integers) |
+| [3805-count-caesar-cipher-pairs](https://github.com/Dhushyanthc/DSA/tree/master/3805-count-caesar-cipher-pairs) |
 ## Recursion
 |  |
 | ------- |
@@ -398,6 +402,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/Dhushyanthc/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0621-task-scheduler](https://github.com/Dhushyanthc/DSA/tree/master/0621-task-scheduler) |
 | [0692-top-k-frequent-words](https://github.com/Dhushyanthc/DSA/tree/master/0692-top-k-frequent-words) |
+| [3805-count-caesar-cipher-pairs](https://github.com/Dhushyanthc/DSA/tree/master/3805-count-caesar-cipher-pairs) |
 ## Trie
 |  |
 | ------- |

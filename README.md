@@ -162,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/Dhushyanthc/DSA/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0860-lemonade-change](https://github.com/Dhushyanthc/DSA/tree/master/0860-lemonade-change) |
 | [0881-boats-to-save-people](https://github.com/Dhushyanthc/DSA/tree/master/0881-boats-to-save-people) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Dhushyanthc/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## String
 |  |
 | ------- |
@@ -192,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0784-letter-case-permutation](https://github.com/Dhushyanthc/DSA/tree/master/0784-letter-case-permutation) |
 | [0844-backspace-string-compare](https://github.com/Dhushyanthc/DSA/tree/master/0844-backspace-string-compare) |
 | [1143-longest-common-subsequence](https://github.com/Dhushyanthc/DSA/tree/master/1143-longest-common-subsequence) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Dhushyanthc/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3805-count-caesar-cipher-pairs](https://github.com/Dhushyanthc/DSA/tree/master/3805-count-caesar-cipher-pairs) |
 ## Stack
 |  |
@@ -291,6 +293,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1143-longest-common-subsequence](https://github.com/Dhushyanthc/DSA/tree/master/1143-longest-common-subsequence) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/Dhushyanthc/DSA/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Dhushyanthc/DSA/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Dhushyanthc/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Linked List
 |  |
 | ------- |
